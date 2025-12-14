@@ -1,0 +1,205 @@
+/* GRID general para Pokémon / Movimientos / Items */
+.grid,
+.pokemon-grid,
+.pokemon-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  gap: 24px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Modal genérico */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 32px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.modal-content button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+
+/* TEXTO DE CARGA */
+.loading-text {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 40px;
+}
+
+/* CARD */
+.pokemon-card {
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* IMAGEN */
+.pokemon-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* NOMBRE */
+.pokemon-name {
+  text-transform: capitalize;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* TIPOS */
+.pokemon-types {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pokemon-type {
+  color: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #ef5350;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 15px 20px;
+  z-index: 1000;
+}
+
+.navbar-search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.navbar-search input {
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: none;
+  width: 50%;
+}
+
+.navbar-search button {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 6px;
+  border: none;
+  background: #222;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar-title {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.navbar-links a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+.navbar-links a:hover {
+  text-decoration: underline;
+}
+
+
+body {
+  padding-top: 85px;
+}
+
+/* --- CARD BASE (Pokémon y Movimientos) --- */
+.pokemon-card {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  width: 200px;
+  text-align: center;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+
+.pokemon-name {
+  text-transform: capitalize;
+  color: black;
+  margin-bottom: 8px;
+}
+
+/* --- TYPES --- */
+.type-badge {
+  display: inline-block;
+  margin-top: 5px;
+
+  color: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
